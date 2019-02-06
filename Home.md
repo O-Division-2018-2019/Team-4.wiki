@@ -28,5 +28,10 @@
 1. Next music should be played manually. 
 
 ### OBJECTIVES
-1. To make a semi-automatic robot w
+1. To make a semi-automatic robot which plays piano.
+1. The instrument should be attached to the robot.
+1. Robot should be compact and align with the instrument.
+1. Robot should be user friendly.
+1. Battery backup is required.
+1. Robot should be movable.
 
