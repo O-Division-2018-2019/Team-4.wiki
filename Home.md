@@ -49,12 +49,14 @@
 1. Attached
 
 # PROBLEM DEFINITION VERSION 1.1:
+To design compact, automated robot to play piano for entertainment purpose.  
 ### CONSTRAINTS
 1. The budget should not exceed Rs.4000.
 1. Project should be completed within 12 weeks.
 1. One time operation of robot should be about 15 to 20 minutes.
 1. Robot should be designed to play in the outdoors. 
-
+# PROBLEM DEFINITION VERSION 1.2:
+TO design compact, automated robot within given budget and time to 
 ### FUNCTIONS
 1. Colorful lights should blink when the robot is playing instrument.
 1. The tapping of key should be aligned automatically.
