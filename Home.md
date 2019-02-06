@@ -4,16 +4,26 @@
 ### DEVELOPERS:
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
-|What is the instrument to be played by the robot|piano
+|What is the instrument to be played by the robot|piano|
 |Whether the robot should be fixed with the instrument or removable|fixed
-|Whether the robot should be movable or static?|static
+|Whether the robot should be movable or static?|static|Establish client's objectives|
 |What should be the size of the robot?|Robot should be compact and align with instrument
 |Is the battery backup required?|Yes
-|What should be the approximate weight of the model?|
-|What is the budget of the project|Rs 4000
-|What is the duration for the project completion?|12 weeks
+|What should be the approximate weight of the model?|with in 2-3 kg
+|What is the budget of the project?|Rs 4000
+|What is the duration for the project completion?|12 weeks|Identify constraints
 |What is the duration of one_time operation of robot?|15-20 minutes
 |Whether the instrument should be played indoor or outdoor?|outdoor
+|Do you want any additional features to be added to robot|Colorfull light should  blink when the robot is playing the music
+|Whether the Tapping of key should be aligned automatic or semi-automatic?|Automatic
+|Adjusting of volume should be manual or automatic?|Manual|Establish Functions
+|Movement of arm should be uni-directional or bi-directional?|Bi-directional
+|Switching to next music should be manual or automatic?|Manual
+
+
+
+
+
 
 
 
