@@ -13,10 +13,13 @@ Benefits of Robot Musician
 # Sources for information are:
 1. https://www.youtube.com/watch?v=-DOHYb1t8Ww
 
+1. https://www.youtube.com/watch?v=rwh_acqT6J0  
+
 1. https://m.youtube.com/watch?v=vFC7ya5Q5n4
 
-Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays.
+1.  https://labs.eleks.com/2014/06/programming-on-a-keyboard-a-piano-keyboard.html
 
+1.  https://www.youtube.com/watch?v=IwuiOwZrzCM
 
 
 # Existing solutions
@@ -54,10 +57,13 @@ The Gameratron : this robot uses “MIDI sequences [to] control 117 robotic stri
 
 7. https://youtu.be/JLdB0WEixjM
 
+![](https://i.ytimg.com/vi/yh1K6FBhkGc/maxresdefault.jpg)
+
 A whimsical collaboration of several devices powered Intel Atom processors revealing how Intel Architecture can be used for real-time capability as it applies in the industrial environment.
 
 8. https://youtu.be/oMFUqMApfnY
 
+![](https://i.ytimg.com/vi/P0Ws1L-nP2k/maxresdefault.jpg)
 Robot mouth's makes a blow, also, the creators needed to synchronize the movements of the fingers with the blow in order to achieve the tune, as you can see it is a real trumpet not a sound recorded...
 
 
