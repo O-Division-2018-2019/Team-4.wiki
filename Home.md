@@ -33,5 +33,36 @@
 1. Robot should be compact and align with the instrument.
 1. Robot should be user friendly.
 1. Battery backup is required.
-1. Robot should be movable.
+1. Robot should be static.
+
+|OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|BATTERY BACK UP|SCORE|
+|----------|---------|--------|-------|---------------|-----|
+|**AUTOMATED**|****|1|1|0|2|
+|**ATTACHED**|0|****|0|0|0|
+|**COMPACT**|0|1|****|0|1|
+|**BATTERY BACK UP**|0|1|1|****|2|
+
+## RANK
+1. Automated
+1. Battery backup
+1. Compact
+1. Attached
+
+# PROBLEM DEFINITION VERSION 1.1:
+### CONSTRAINTS
+1. The budget should not exceed Rs.4000.
+1. Project should be completed within 12 weeks.
+1. One time operation of robot should be about 15 to 20 minutes.
+1. Robot should be designed to play in the outdoors. 
+
+### FUNCTIONS
+1. Colorful lights should blink when the robot is playing instrument.
+1. The tapping of key should be aligned automatically.
+1. Adjusting of volume should be done manually.
+1. Movement of arms should be bi-directional.
+1. Switching to next music should be manual.
+
+# PROBLEM DEFINITION VERSION 1.2:
+
+
 
