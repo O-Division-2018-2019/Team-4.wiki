@@ -90,5 +90,28 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 |3|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://youtu.be/MbV2F-_lo9c|
 |4|180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires| |
 
+# Cost estimation box
+
+|Sl.no|Component|quantity|price(in ruppees)|
+|-----|---------|--------|-----------------|
+|1|Aurdino mega+Cable|1|930|
+|2|60 rpm gear DC box|1|170|
+|3|POT 10K|1|8|
+|4|Bread board 440pts|1|90|
+|5|Wire stripper|1|55|
+|6|1/22 Wire packet|1|35|
+|7|LED 5mm|10|20|
+|8|SG-90 Servo|1|170|
+|9|5V stepper Motor+ULN2003 Driver|1|250|
+|10|Jumper Wire|20|60|
+|11|12V 2A Adapter|1|200|
+|12|7805 IC|1|15|
+|13|All in one resistor box 1/4w|1|35|
+|14|Bluetooth module|1|250|
+
+Total=2288
+
+
+
 
 
