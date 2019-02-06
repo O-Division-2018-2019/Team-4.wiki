@@ -56,7 +56,7 @@
 1. One time operation of robot should be about 15 to 20 minutes.
 1. Robot should be designed to play in the outdoors. 
 # PROBLEM DEFINITION VERSION 1.2:
-### "To design compact, automated robot within given budget and time to play piano in the outdoors for entertainment".
+### "To design compact, automated robot within given budget and time to play piano in the outdoors ".
 ### FUNCTIONS
 1. Colourful lights should blink when the robot is playing instrument.
 1. The tapping of key should be aligned automatically.
@@ -65,7 +65,7 @@
 1. Switching to next music should be manual.
 
 # PROBLEM DEFINITION VERSION 1.2:
-### "To design compact, automated robot with manual adjustment of volume and controls within given budget and time and make it attractive enough using colourful lights to play piano in the outdoors for entertainment"
+### "To design compact, automated robot with manual adjustment of volume and controls within given budget and time and make it attractive enough using colourful lights to play piano in the outdoors "
 
 
 
