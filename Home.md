@@ -1,7 +1,7 @@
 # PROBLEM DEFINITION 
-### CLIENTS: GUIDE 
-### USERS: product Owner
-### DEVELOPERS:
+### CLIENTS: Guide.
+### USERS: product Owner.
+### DEVELOPERS:Designers.
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
 |What is the instrument to be played by the robot|piano|
