@@ -67,7 +67,7 @@ A whimsical collaboration of several devices powered Intel Atom processors revea
 Robot mouth's makes a blow, also, the creators needed to synchronize the movements of the fingers with the blow in order to achieve the tune, as you can see it is a real trumpet not a sound recorded...
 
 
-Components,subcomponents needed for design
+Components,subcomponents needed for design:
 
 • DC motor • Ardunio  • Battery (for storage) • 360 rotation servo motor • Micro-Speaker
 
