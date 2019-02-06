@@ -23,6 +23,8 @@ Made a simple robotic one finger piano plinker using two servos, Arduino Uno, so
 
 1. https://youtu.be/c2JChnwv2Ws
 
+![](http://i2.cdn.turner.com/cnn/dam/assets/140312125126-robot-musicians-horizontal-gallery.jpg)
+
 Trons are a “New Zealand garage robot band.” Listening to them (it?) play, they have a really unique, light sound that in my mind somehow fits in with their strangely shaped heads and geographic location. It’s a simpler band than some of the acts listed here, but really enjoyable to watch and hear.
 
 2. https://youtu.be/GK9n97fN1Go
@@ -31,10 +33,13 @@ Z-Machines We’ve showcased a small act, and even two bands that had a robo-spl
 
 3. https://youtu.be/b6U_5qAoLto
 
+![](https://hackadaycom.files.wordpress.com/2009/11/eric01-1_jpg.jpg)
+
 Robotic Drum Kit Although a drum kit couldn’t be considered a full band, each drum or other percussion instrument here functions somewhat separately. As shown in the video, it’s able to pound out nice rhythm with everything playing together.
 
 4. https://youtu.be/IAXYw-MMDJ8
 
+![](https://i.ytimg.com/vi/rwh_acqT6J0/maxresdefault.jpg)
 Troy Rogers: Music The robots listen to the audio signal from the drums in real time, deriving pitch (which leads to interesting output given the noisiness of drums and cymbals), rhythmic, and timbral patterns. Steve also hears and responds to the robots, and the robots hear each other, giving rise to some beautifully chaotic feedback and noise in the control signal pathways, pushing the human-robot system into rock overdrive.
 
 5.	https://player.vimeo.com/video/10330585
@@ -42,6 +47,8 @@ Troy Rogers: Music The robots listen to the audio signal from the drums in real 
 Human Controlled Robot Orchestra Musicians play their instruments, but the robotic elements are controlled by humans. The musical results are quite good, with a distinct Indian influence.
 
 6. https://youtu.be/P-n7Svddh-I
+
+![](https://i2.wp.com/makezine.com/wp-content/uploads/2015/09/band-captured-e1441401263382.jpg?resize=1200%2C670&strip=all&ssl=1)
 
 The Gameratron : this robot uses “MIDI sequences [to] control 117 robotic striking mechanisms that produce intricately woven and rhythmic sound.” It certainly has a unique sound, and looks quite good as well!
 
