@@ -53,4 +53,14 @@ A whimsical collaboration of several devices powered Intel Atom processors revea
 
 Robot mouth's makes a blow, also, the creators needed to synchronize the movements of the fingers with the blow in order to achieve the tune, as you can see it is a real trumpet not a sound recorded...
 
+|sl.no|components/parts used|Mechanisms and working principals identified|Links|
+|-----|---------------------|--------------------------------------------|-----|
+|1|Arduino Wi-Fi adapter(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|https://youtu.be/UoBUXOOdLXY|
+| |Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment| |
+|2|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.farnell.com/datasheets/1682209.pdf&ved=2ahUKEwjX05my9abgAhUPX30KHbdtAvAQFjAAegQIBBAB&usg=AOvVaw2hpzYjytzW3E48klQUKjqJ|
+| |Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision| |
+|3|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://youtu.be/MbV2F-_lo9c|
+| |180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires| |
+
+
 
