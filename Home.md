@@ -14,16 +14,19 @@
 |What is the duration for the project completion?|12 weeks|Identify constraints
 |What is the duration of one_time operation of robot?|15-20 minutes
 |Whether the instrument should be played indoor or outdoor?|outdoor
-|Do you want any additional features to be added to robot|Colorfull light should  blink when the robot is playing the music
+|Do you want any additional features to be added to robot|Colorful light should  blink when the robot is playing the music
 |Whether the Tapping of key should be aligned automatic or semi-automatic?|Automatic
 |Adjusting of volume should be manual or automatic?|Manual|Establish Functions
 |Movement of arm should be uni-directional or bi-directional?|Bi-directional
 |Switching to next music should be manual or automatic?|Manual
 
+## REQUIREMENTS
+1. Robot should be designed to play piano.
+1. Battery Backup required.
+1. Colorful light should blink when the robot is playing the music.
+1. Automatic tapping of key should be done.
+1. Next music should be played manually. 
 
-
-
-
-
-
+### OBJECTIVES
+1. To make a semi-automatic robot w
 
