@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION 
 ### CLIENTS: GUIDE 
-### USERS: 
+### USERS: product Owner
 ### DEVELOPERS:
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
@@ -24,7 +24,7 @@
 1. Robot should be designed to play piano.
 1. Battery Backup required.
 1. Colorful light should blink when the robot is playing the music.
-1. Automatic tapping of key should be done.
+1. keyboard keys should be tapped automatically using aligned arm. 
 1. Next music should be played manually. 
 
 ### OBJECTIVES
@@ -49,22 +49,23 @@
 1. Attached
 
 # PROBLEM DEFINITION VERSION 1.1:
-To design compact, automated robot to play piano for entertainment purpose.  
+### "To design compact, automated robot to play piano for entertainment purpose".  
 ### CONSTRAINTS
 1. The budget should not exceed Rs.4000.
 1. Project should be completed within 12 weeks.
 1. One time operation of robot should be about 15 to 20 minutes.
 1. Robot should be designed to play in the outdoors. 
 # PROBLEM DEFINITION VERSION 1.2:
-TO design compact, automated robot within given budget and time to 
+### "To design compact, automated robot within given budget and time to play piano in the outdoors for entertainment".
 ### FUNCTIONS
-1. Colorful lights should blink when the robot is playing instrument.
+1. Colourful lights should blink when the robot is playing instrument.
 1. The tapping of key should be aligned automatically.
 1. Adjusting of volume should be done manually.
 1. Movement of arms should be bi-directional.
 1. Switching to next music should be manual.
 
 # PROBLEM DEFINITION VERSION 1.2:
+### "To design compact, automated robot with manual adjustment of volume and controls within given budget and time and make it attractive enough using colourful lights to play piano in the outdoors for entertainment"
 
 
 
