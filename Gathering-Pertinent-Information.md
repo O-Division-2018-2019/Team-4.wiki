@@ -28,7 +28,7 @@ Benefits of Robot Musician:
 
 ![](http://i2.cdn.turner.com/cnn/dam/assets/140312125126-robot-musicians-horizontal-gallery.jpg)
 
-Trons are a “New Zealand garage robot band.” Listening to them (it?) play, they have a really unique, light sound that in my mind somehow fits in with their strangely shaped heads and geographic location. It’s a simpler band than some of the acts listed here, but really enjoyable to watch and hear.
+Trons are a “New Zealand garage robot band.” Listening to them ,they have a really unique, light sound that in my mind somehow fits in with their strangely shaped heads and geographic location. It’s a simpler band than some of the acts listed here, but really enjoyable to watch and hear.
 
 2. https://youtu.be/GK9n97fN1Go
 
@@ -88,7 +88,7 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 |2|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.farnell.com/datasheets/1682209.pdf&ved=2ahUKEwjX05my9abgAhUPX30KHbdtAvAQFjAAegQIBBAB&usg=AOvVaw2hpzYjytzW3E48klQUKjqJ|
 | |Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision| |
 |3|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://youtu.be/MbV2F-_lo9c|
-| |180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires| |
+|4|180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires| |
 
 
 
