@@ -53,6 +53,17 @@ A whimsical collaboration of several devices powered Intel Atom processors revea
 
 Robot mouth's makes a blow, also, the creators needed to synchronize the movements of the fingers with the blow in order to achieve the tune, as you can see it is a real trumpet not a sound recorded...
 
+
+Components, subcomponents needed for design
+• DC motor • Ardunio • Solar cell • Battery (for storage) • Chassis • Wi-Fi adapter • 360 rotation servo motor • Micro-Speaker
+Working Principle
+DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
+Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
+Solar cell: When light reaches the p-n junction, the light photons can quickly enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
+Wifi adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
+Servo motor: A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
+Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
+
 |sl.no|components/parts used|Mechanisms and working principals identified|Links|
 |-----|---------------------|--------------------------------------------|-----|
 |1|Arduino Wi-Fi adapter(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|https://youtu.be/UoBUXOOdLXY|
