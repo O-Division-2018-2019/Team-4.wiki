@@ -5,6 +5,7 @@
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
 |What is the instrument to be played by the robot?|Piano|
+|For which need do you want the product to be designed?|Entertainment purpose|
 |Whether the robot should be fixed with the instrument or removable?|Fixed
 |Whether the robot should be movable or static?|static|Establish client's objectives|
 |What should be the size of the robot?|Robot should be compact and align with instrument
