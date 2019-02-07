@@ -4,14 +4,14 @@
 ### DEVELOPERS: Vishal V Mangodi, Vishal S Teli, Spoorthi S Bekal, Sunidhi S Kulkarni.
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
-|What is the instrument to be played by the robot?|Piano|
+|What is the instrument to be played by the robot?|Piano|Objectives|
 |For which need do you want the product to be designed?|Entertainment purpose|
 |Whether the robot should be fixed with the instrument or removable?|Fixed
-|Whether the robot should be movable or static?|static|Establish client's objectives|
+|Whether the robot should be movable or static?|static|
 |What should be the size of the robot?|Robot should be compact and align with instrument
-|What should be the approximate weight of the model?|with in 2-3 kg
+|What should be the approximate weight of the model?|with in 2-3 kg|Constraints|
 |What is the budget of the project?|Rs 4000
-|What is the duration for the project completion?|12 weeks|Identify constraints
+|What is the duration for the project completion?|12 weeks
 |What is the duration of one_time operation of robot?|15-20 minutes
 |Whether the instrument should be played indoor or outdoor?|outdoor
 |Do you want any additional features to be added to robot|Colorful light should  blink when the robot is playing the music
