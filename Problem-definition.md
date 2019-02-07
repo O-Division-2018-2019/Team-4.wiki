@@ -8,16 +8,19 @@
 |For which need do you want the product to be designed?|Entertainment purpose|
 |Whether the robot should be fixed with the instrument or removable?|Fixed
 |What should be the size of the robot?|Robot should be compact and align with instrument
-|What should be the approximate weight of the model?|with in 2-3 kg|Constraints|
-|What is the budget of the project?|Rs 4000
+|What should be the approximate weight of the model?|Minimum
+What is the budget of the project?|Rs 4000|Constraints|
+|What should be the size of piano to be used?|Approximately 40 cm
 |What is the duration for the project completion?|12 weeks
 |What is the duration of one_time operation of robot?|15-20 minutes
 |Whether the instrument should be played indoor or outdoor?|outdoor
-|Do you want any additional features to be added to robot|Colorful light should  blink when the robot is playing the music
+|Do you want any additional features to be added to robot|Colorful light should  blink when the robot is playing the music|Functions
 |Whether the Tapping of key should be aligned automatic or semi-automatic?|Automatic
-|Adjusting of volume should be manual or automatic?|Manual|Establish Functions
+|Adjusting of volume should be manual or automatic?|Manual|
 |Movement of arm should be uni-directional or bi-directional?|Bi-directional
 |Switching to next music should be manual or automatic?|Manual
+|Do you want an indicative light to show the machine is on or off?|yes
+
 
 ## REQUIREMENTS
 1. Robot should be designed to play piano.
@@ -29,6 +32,7 @@
 1. To make a semi-automatic robot which plays piano.
 1. The instrument should be attached to the robot.
 1. Robot should be compact and align with the instrument.
+1. weight of the Robot should be minimum.
 1. It should be used by all the age group.
 
 |OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|PURPOSE|SCORE|
@@ -60,6 +64,7 @@
 1. Colourful lights should blink when the robot is playing instrument.
 1. Adjusting of volume should be done manually.
 1. Movement of arms should be bi-directional.
+1. ON/OFF state of machine should be indicated by light.
 
 
 # PROBLEM DEFINITION VERSION 1.3:
