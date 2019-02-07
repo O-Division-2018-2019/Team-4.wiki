@@ -7,7 +7,6 @@
 |What is the instrument to be played by the robot?|Piano|Objectives|
 |For which need do you want the product to be designed?|Entertainment purpose|
 |Whether the robot should be fixed with the instrument or removable?|Fixed
-|Whether the robot should be movable or static?|static|
 |What should be the size of the robot?|Robot should be compact and align with instrument
 |What should be the approximate weight of the model?|with in 2-3 kg|Constraints|
 |What is the budget of the project?|Rs 4000
@@ -30,7 +29,6 @@
 1. To make a semi-automatic robot which plays piano.
 1. The instrument should be attached to the robot.
 1. Robot should be compact and align with the instrument.
-1. Robot should be static.
 1. It should be used by all the age group.
 
 |OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|PURPOSE|SCORE|
