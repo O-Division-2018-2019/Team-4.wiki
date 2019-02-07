@@ -33,7 +33,6 @@
 1. Robot should be compact and align with the instrument.
 1. Robot should be static.
 1. Battery backup is required.
-1. Robot should be user friendly .
 
 |OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|BATTERY BACK UP|SCORE|
 |----------|---------|--------|-------|---------------|-----|
