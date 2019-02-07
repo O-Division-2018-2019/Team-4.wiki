@@ -37,11 +37,11 @@
 |**AUTOMATED**|****|1|1|0|2|
 |**ATTACHED**|0|****|0|0|0|
 |**COMPACT**|0|1|****|0|1|
-|**BATTERY BACK UP**|0|1|1|****|2|
+|**USER FRIENDLY**|0|1|1|****|2|
 
 ## RANK
 1. Automated
-1. Battery backup
+1. User friendly
 1. Compact
 1. Attached
 
