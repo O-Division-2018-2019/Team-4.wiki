@@ -31,7 +31,6 @@
 1. The instrument should be attached to the robot.
 1. Robot should be compact and align with the instrument.
 1. Robot should be static.
-1. Battery backup is required.
 1. It should be used by all the age group.
 
 |OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|BATTERY BACK UP|SCORE|
