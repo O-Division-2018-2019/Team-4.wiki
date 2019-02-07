@@ -1,7 +1,7 @@
 # PROBLEM DEFINITION 
 ### CLIENTS: Guide.
 ### USERS: Customers.
-### DEVELOPERS: Vishal V Mangodi, Vishal S Teli, Spoorti Bekal, Sunidhi Kulkarni.
+### DEVELOPERS: Vishal V Mangodi, Vishal S Teli, Spoorthi S Bekal, Sunidhi S Kulkarni.
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
 |What is the instrument to be played by the robot?|Piano|
