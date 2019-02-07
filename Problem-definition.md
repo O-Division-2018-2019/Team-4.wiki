@@ -50,6 +50,7 @@
 1. The budget should not exceed Rs.4000.
 1. Project should be completed within 12 weeks.
 1. One time operation of robot should be about 15 to 20 minutes.
+1. Size of the piano should be approximately 40 cm.
 1. For lighting, number of LED's should not exceed 10.
 1. Robot should be designed to play in the outdoors. 
 
@@ -57,7 +58,6 @@
 ### "To design compact, automated robot within given budget and time to play piano in the outdoors ".
 ### FUNCTIONS
 1. Colourful lights should blink when the robot is playing instrument.
-1. The tapping of key should be aligned automatically.
 1. Adjusting of volume should be done manually.
 1. Movement of arms should be bi-directional.
 1. Switching to next music should be manual.
