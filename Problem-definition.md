@@ -22,7 +22,6 @@
 
 ## REQUIREMENTS
 1. Robot should be designed to play piano.
-1. Battery Backup required.
 1. Colourful light should blink when the robot is playing the music.
 1. keyboard keys should be tapped automatically using aligned arm. 
 1. Next music should be played manually. 
