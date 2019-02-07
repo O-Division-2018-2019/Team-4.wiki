@@ -20,6 +20,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 |Movement of arm should be uni-directional or bi-directional?|Bi-directional
 |Switching to next music should be manual or automatic?|Manual
 |Do you want an indicative light to show the machine is on or off?|yes
+|What should be the range from which robot can be controlled?|5 m radius
 
 
 ## REQUIREMENTS
@@ -65,9 +66,10 @@ What is the budget of the project?|Rs 4000|Constraints|
 1. Adjusting of volume should be done manually.
 1. Movement of arms should be bi-directional.
 1. ON/OFF state of machine should be indicated by light.
+1. Controlling range of robot should be  5 m radius.
 
 
 # PROBLEM DEFINITION VERSION 1.3:
-### "To design compact, automated bi-directional armed robot to play piano of approximately 40 cm size in the outdoors for the Entertainment with manual adjustment of volume and controls within given budget and time and make it attractive enough using colourful lights ,Which can be operated by all the age group"
+### "To design compact, automated bi-directional armed robot to play piano of approximately 40 cm size in the outdoors for the Entertainment with manual adjustment of volume and controlling range of robot should be 5 m, within given budget and time and make it attractive enough using colourful lights ,Which can be operated by all the age group"
 
 
