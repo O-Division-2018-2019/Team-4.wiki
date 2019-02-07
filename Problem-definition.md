@@ -8,7 +8,6 @@
 |Whether the robot should be fixed with the instrument or removable?|Fixed
 |Whether the robot should be movable or static?|static|Establish client's objectives|
 |What should be the size of the robot?|Robot should be compact and align with instrument
-|Is the battery backup required?|Yes
 |What should be the approximate weight of the model?|with in 2-3 kg
 |What is the budget of the project?|Rs 4000
 |What is the duration for the project completion?|12 weeks|Identify constraints
