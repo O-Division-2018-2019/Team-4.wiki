@@ -55,6 +55,7 @@
 1. Project should be completed within 12 weeks.
 1. One time operation of robot should be about 15 to 20 minutes.
 1. Robot should be designed to play in the outdoors. 
+
 # PROBLEM DEFINITION VERSION 1.2:
 ### "To design compact, automated robot within given budget and time to play piano in the outdoors ".
 ### FUNCTIONS
