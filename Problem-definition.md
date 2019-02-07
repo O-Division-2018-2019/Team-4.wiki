@@ -60,7 +60,7 @@
 1. Colourful lights should blink when the robot is playing instrument.
 1. Adjusting of volume should be done manually.
 1. Movement of arms should be bi-directional.
-1. Switching to next music should be manual.
+
 
 # PROBLEM DEFINITION VERSION 1.3:
 ### "To design compact, automated robot with manual adjustment of volume and controls within given budget and time and make it attractive enough using colourful lights to play piano in the outdoors "
