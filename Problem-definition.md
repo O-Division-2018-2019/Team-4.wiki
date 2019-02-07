@@ -32,7 +32,7 @@
 1. Robot should be static.
 1. It should be used by all the age group.
 
-|OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|BATTERY BACK UP|SCORE|
+|OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|USER FRIENDLY|SCORE|
 |----------|---------|--------|-------|---------------|-----|
 |**AUTOMATED**|****|1|1|0|2|
 |**ATTACHED**|0|****|0|0|0|
