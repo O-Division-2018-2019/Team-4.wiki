@@ -33,12 +33,12 @@
 1. Robot should be static.
 1. It should be used by all the age group.
 
-|OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|USER FRIENDLY|SCORE|
+|OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|PURPOSE|SCORE|
 |----------|---------|--------|-------|---------------|-----|
 |**AUTOMATED**|****|1|1|0|2|
 |**ATTACHED**|0|****|0|0|0|
 |**COMPACT**|0|1|****|0|1|
-|**USER FRIENDLY**|0|1|1|****|2|
+|**PURPOSE**|0|1|1|****|2|
 
 ## RANK
 1. Automated
