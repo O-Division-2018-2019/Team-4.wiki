@@ -1,11 +1,11 @@
 # PROBLEM DEFINITION 
 ### CLIENTS: Guide.
-### USERS: Product Owner.
-### DEVELOPERS:Designers.
+### USERS: Customers.
+### DEVELOPERS: Vishal V M, Vishal S T, Spoorti, Sunidhi.
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
-|What is the instrument to be played by the robot|piano|
-|Whether the robot should be fixed with the instrument or removable|fixed
+|What is the instrument to be played by the robot?|Piano|
+|Whether the robot should be fixed with the instrument or removable?|Fixed
 |Whether the robot should be movable or static?|static|Establish client's objectives|
 |What should be the size of the robot?|Robot should be compact and align with instrument
 |Is the battery backup required?|Yes
@@ -23,7 +23,7 @@
 ## REQUIREMENTS
 1. Robot should be designed to play piano.
 1. Battery Backup required.
-1. Colorful light should blink when the robot is playing the music.
+1. Colourful light should blink when the robot is playing the music.
 1. keyboard keys should be tapped automatically using aligned arm. 
 1. Next music should be played manually. 
 
@@ -64,7 +64,7 @@
 1. Movement of arms should be bi-directional.
 1. Switching to next music should be manual.
 
-# PROBLEM DEFINITION VERSION 1.2:
+# PROBLEM DEFINITION VERSION 1.3:
 ### "To design compact, automated robot with manual adjustment of volume and controls within given budget and time and make it attractive enough using colourful lights to play piano in the outdoors "
 
 
