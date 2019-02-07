@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION 
 ### CLIENTS: Guide.
-### USERS: product Owner.
+### USERS: Product Owner.
 ### DEVELOPERS:Designers.
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
