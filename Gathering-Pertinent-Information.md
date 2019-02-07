@@ -92,7 +92,7 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 
 # Cost estimation box
 
-|Sl.no|Component|quantity|price(in ruppees)|
+|Sl.no|Component|quantity|price(in rupees)|
 |-----|---------|--------|-----------------|
 |1|Aurdino mega+Cable|1|930|
 |2|60 rpm gear DC box|1|170|
@@ -109,7 +109,7 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 |13|All in one resistor box 1/4w|1|35|
 |14|Bluetooth module|1|250|
 
-Total=2288
+Total=Rs 2288
 
 
 
