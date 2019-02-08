@@ -58,16 +58,18 @@ What is the budget of the project?|Rs 4000|Constraints|
 1. Size of the piano should be approximately 40 cm.
 1. For lighting, number of LED's should not exceed 10.
 1. Robot should be designed to play in the outdoors. 
+1. Each music should not exceed 2 minutes.
+
 
 # PROBLEM DEFINITION VERSION 1.2:
 ### "To design compact, automated robot within given budget and time to play piano in the outdoors ".
 ### FUNCTIONS
 1. Colourful lights should blink when the robot is playing instrument.
-1. Adjusting of volume should be done manually.
 1. Movement of arms should be bi-directional.
 1. ON/OFF state of machine should be indicated by light.
 1. Controlling range of robot should be  5 m radius.
 1. Indication while shifting from one music to another music.
+1. User should be given options to choose the music.
 
 
 # PROBLEM DEFINITION VERSION 1.3:
