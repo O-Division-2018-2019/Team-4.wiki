@@ -59,6 +59,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 1. For lighting, number of LED's should not exceed 10.
 1. Robot should be designed to play in the outdoors. 
 1. Each music should not exceed 2 minutes.
+1. Number of options of music given to the user should be at least three.
 
 
 # PROBLEM DEFINITION VERSION 1.2:
