@@ -70,6 +70,6 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 
 # PROBLEM DEFINITION VERSION 1.3:
-### "To design compact, automated bi-directional armed robot to play piano of approximately 40 cm size in the outdoors for the Entertainment with manual adjustment of volume and controlling range of robot should be 5 m and ON/OFF state of robot should be indicated by light , within given budget and time and make it attractive enough using colourful lights ,Which can be operated by all the age group"
+### "To design compact, automated bi-directional armed robot to play piano of approximately 40 cm size in the outdoors for the Entertainment with manual adjustment of volume and controlling range of robot should be 5 m and ON/OFF state of robot should be indicated by light and make it attractive enough using colourful lights within given budget and time,Which can be operated by all the age group"
 
 
