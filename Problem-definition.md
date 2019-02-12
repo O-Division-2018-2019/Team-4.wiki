@@ -19,7 +19,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 |Whether the Tapping of key should be aligned automatic or semi-automatic?|Automatic
 |User should be given options to select the music?|yes|
 |Movement of arm should be uni-directional or bi-directional?|Bi-directional
-|Switching to next music should be manual or automatic?|Manual
+|Switching to next music should be automatic or user controlled?|User controlled
 |Do you want an indicative light to show the machine is on or off?|yes
 |What should be the range from which robot can be controlled?|5 m radius
 
@@ -51,7 +51,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 1. Attached
 
 # PROBLEM DEFINITION VERSION 1.1:
-### "To design compact, automated robot to play piano for entertainment purpose".  
+### "To design compact, automated robot to play piano for entertainment which can be operated by all the age group."  
 ### CONSTRAINTS
 1. The budget should not exceed Rs.4000.
 1. Project should be completed within 12 weeks.
@@ -64,7 +64,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 
 # PROBLEM DEFINITION VERSION 1.2:
-### "To design compact, automated robot within given budget and time to play piano in the outdoors ".
+### "To design compact, automated robot of size 40 cm approximately with 25 keys within given budget and time to play piano in the outdoors for entertainment. Each music should not exceed 2 minutes and at least three options should be given to the user to select the desired music."
 ### FUNCTIONS
 1. Colourful lights should blink when the robot is playing instrument.
 1. Movement of arms should be bi-directional.
@@ -75,6 +75,6 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 
 # PROBLEM DEFINITION VERSION 1.3:
-### "To design compact, automated bi-directional armed robot to play piano of approximately 40 cm size of 25 keys in the outdoors for  Entertainment. Controlling range of robot should be 5 m and ON/OFF state of robot and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colourful lights within given budget and time,Which can be operated by all the age group"
+### "To design compact, automated bi-directional armed robot to play piano of approximately 40 cm size of 25 keys in the outdoors for  Entertainment. Controlling range of robot should be 5 m and ON/OFF state of robot and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colourful lights within given budget and time,Which can be operated by all the age group."
 
 
