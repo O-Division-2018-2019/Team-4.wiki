@@ -69,7 +69,6 @@ What is the budget of the project?|Rs 4000|Constraints|
 1. Colourful lights should blink when the robot is playing instrument.
 1. Movement of arms should be bi-directional.
 1. ON/OFF state of machine should be indicated by light.
-1. Controlling range of robot should be  5 m radius.
 1. Indication while shifting from one music to another music.
 1. User should be given options to choose the music.
 
