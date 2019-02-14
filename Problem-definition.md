@@ -4,7 +4,7 @@
 ### DEVELOPERS: Vishal V Mangodi, Vishal S Teli, Spoorthi S Bekal, Sunidhi S Kulkarni.
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
-|What is the instrument to be played by the robot?|Piano|Objectives|
+|What is the instrument to be played by the machine?|Piano|Objectives|
 |For which need do you want the product to be designed?|Entertainment purpose|
 |Whether the robot should be fixed with the instrument or removable?|Fixed
 |What should be the size of the robot?|Robot should be compact and align with instrument
