@@ -33,7 +33,10 @@ Sub functions
 
 |function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|Indication|||||
-||||||
-||||||
-||||||
+|Indication|LED|Buzzer|Voice message|Display message|
+|Controlling machine|RF module|IR module|Bluetooth module| |
+|Display|LCD display board|Laptop|Mobile|Holographic display|
+|Input|Spark fun|Sensor|Voice command|Mobile|
+|Arm motion|Free sliding|Rack and pinion|Wheels|Belt drive|
+|Arm morphology|One fingered arm|Mounted arm|Arm fixed at the front| |
+|Tapping keys|Servo motor|Cam mechanism|||
