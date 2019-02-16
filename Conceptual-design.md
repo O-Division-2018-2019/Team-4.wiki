@@ -7,6 +7,8 @@
 |1.Power supply|1.Light energy|
 |2.Selection of music|2.Sound|
 |3.Programming musical notes|3.Mechanical work|
+![screenshot 9](https://user-images.githubusercontent.com/47130834/52900934-bba5e880-3222-11e9-8cfa-1f3b3f5bce51.png)
+
 
 ## Task 2.3:Glass box representation of the above system
 ### Functions
