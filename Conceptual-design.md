@@ -29,3 +29,11 @@ Sub functions
 |---|---|-----|
 |Alignment of robot arm|Tapping of keys according to selected music|Blinking of colorful lights|
 
+##  Task 2.4:Morphological Charts
+
+|function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
+|Indication|||||
+||||||
+||||||
+||||||
