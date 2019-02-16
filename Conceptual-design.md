@@ -8,6 +8,9 @@
 |2.Selection of music|2.Sound|
 |3.Programming musical notes|3.Mechanical work|
 
+![screenshot 10](https://user-images.githubusercontent.com/47130834/52901034-cdd45680-3223-11e9-97f2-cac7251e82b7.png)
+
+
 ## Task 2.3:Glass box representation of the above system
 ### Functions
 1.Turning on the system
