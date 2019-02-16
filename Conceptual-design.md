@@ -16,8 +16,16 @@ Sub functions
 |One|Two|Three|
 |---|---|-----|
 |Switching on power button|Indication light will glow|Activation and alignment of robotic arm|
+
 2.Operation of system
 
-|---|---|---|
-|Display of music options|Selection of music|
+|One|Two|Three|
+|---|---|-----|
+|Display of music options|Selection of music|Switching to next music|
+
+3.Playing instrument
+
+|One|Two|Three|
+|---|---|-----|
+|Alignment of robot arm|Tapping of keys according to selected music|Blinking of colorful lights|
 
