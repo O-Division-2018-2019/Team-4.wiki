@@ -13,7 +13,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 |What should be the size of piano to be used?|Approximately 40 cm
 |What is the duration for the project completion?|12 weeks
 |What is the duration of one_time operation of machine?|15-20 minutes
-|How many musics should the robot play?|Atleast 3|
+|How many musics should the robot play?|At least 3|
 |Whether the instrument should be played indoor or outdoor?|outdoor
 |Do you want any additional features to be added to robot|Colorful light should  blink when the robot is playing the music|Functions
 |Whether the Tapping of key should be aligned automatic or semi-automatic?|Automatic
@@ -55,18 +55,18 @@ What is the budget of the project?|Rs 4000|Constraints|
 ### CONSTRAINTS
 1. The budget should not exceed Rs.4000.
 1. Project should be completed within 12 weeks.
-1. One time operation of robot should be about 15 to 20 minutes.
-1. Size of the piano should be approximately 40 cm.
-1. For lighting, number of LED's should not exceed 10.
+1. One time operation of robot should be  15 minutes.
+1. Size of the piano should be 40 cm.
+1. For lighting, number of LED's should be 10.
 1. Robot should be designed to play in the outdoors. 
-1. Each music should not exceed 2 minutes.
-1. Number of options of music given to the user should be at least three.
+1. Each music should be of 2 minutes.
+1. Number of options of music given to the user should be three.
 
 
 # PROBLEM DEFINITION VERSION 1.2:
-### "To design compact, automated machine of size 40 cm approximately with 25 keys within given budget and time to play piano in the outdoors for entertainment. Each music should not exceed 2 minutes and at least three options should be given to the user to select the desired music."
+### "To design compact, automated machine of size 40 cm with 25 keys within given budget and time to play piano in the outdoors for entertainment. Each music should not exceed 2 minutes and at least three options should be given to the user to select the desired music."
 ### FUNCTIONS
-1. Colourful lights should blink when the machine is playing instrument.
+1. Colorful lights should blink when the machine is playing instrument.
 1. Movement of arms should be bi-directional.
 1. ON/OFF state of machine should be indicated by light.
 1. Indication while shifting from one music to another music.
@@ -74,6 +74,6 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 
 # PROBLEM DEFINITION VERSION 1.3:
-### "To design compact, automated bi-directional armed machine to play piano of approximately 40 cm size of 25 keys in the outdoors for  Entertainment. Controlling range of machine should be 5 m and ON/OFF state of machine and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colourful lights within given budget and time,Which can be operated by all the age group."
+### "To design compact, automated bi-directional armed machine to play piano of 40 cm size of 25 keys in the outdoors for  Entertainment. Controlling range of machine should be 5 m and ON/OFF state of machine and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colorful lights within given budget and time,Which can be operated by all the age group."
 
 
