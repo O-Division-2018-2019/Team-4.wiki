@@ -12,8 +12,9 @@
 ### Functions
 1.Turning on the system
 Sub functions
-|1|2|3|
-|-|-|-|
+
+|One|Two|Three|
+|---|---|-----|
 |Switching on power button|Indication light will glow|Activation and alignment of robotic arm|
 2.Operation of system
 
