@@ -11,7 +11,11 @@
 ## Task 2.3:Glass box representation of the above system
 ### Functions
 1.Turning on the system
+
+|---|---|---|
 |Switching on power button|Indication light will glow|Activation and alignment of robotic arm|
 2.Operation of system
+
+|---|---|---|
 |Display of music options|Selection of music|
 
