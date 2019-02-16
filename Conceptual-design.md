@@ -11,7 +11,6 @@
 ## Task 2.3:Glass box representation of the above system
 ### Functions
 1.Turning on the system
-Sub functions
 
 |One|Two|Three|
 |---|---|-----|
