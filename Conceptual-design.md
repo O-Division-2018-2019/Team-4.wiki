@@ -6,7 +6,7 @@
 |------|-------|
 |1.Power supply|1.Light energy|
 |2.Selection of music|2.Sound|
-|3.Programming musical notes|3.Mechanical work|
+
 
 ![screenshot 10](https://user-images.githubusercontent.com/47130834/52901034-cdd45680-3223-11e9-97f2-cac7251e82b7.png)
 
@@ -17,9 +17,9 @@
 
 |One|Two|Three|
 |---|---|-----|
-|Switching on power button|Indication light will glow|Activation and alignment of robotic arm|
+|Switching on power button|Indication|Activation and alignment of system|
 
-2.Operation of system
+2.User interface
 
 |One|Two|Three|
 |---|---|-----|
@@ -29,7 +29,7 @@
 
 |One|Two|Three|
 |---|---|-----|
-|Alignment of robot arm|Tapping of keys according to selected music|Blinking of colorful lights|
+|Alignment of stroke|Playing of keys according to selected music|Blinking of colorful lights|
 
 ![screenshot 1](https://user-images.githubusercontent.com/47130806/52896727-8339e680-31f1-11e9-815a-53e4b813da79.png)
 
@@ -39,9 +39,9 @@
 |function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Indication|LED|Buzzer|Voice message|Display message|
-|Controlling machine|RF module|IR module|Bluetooth module| |
+|Controlling machine|Mobile app|IR module|Bluetooth module|Remote |
 |Display|LCD display board|Laptop|Mobile|Holographic display|
-|Input|Spark fun|Sensor|Voice command|Mobile|
-|Arm motion|Free sliding|Rack and pinion|Wheels|Belt drive|
-|Arm morphology|One fingered arm|Mounted arm|Arm fixed at the front|Humanoid arm |
-|Tapping keys|Servo motor|Cam mechanism|||
+|Input|Spark fun|Key pad|Voice command|Mobile|
+|Mechanism|Free sliding|Rack and pinion|Wheels|Belt drive|
+|Description of stroke|One fingered arm|Mounted arm|Arm fixed at the front|Humanoid arm |
+|playing keys|Servo motor|Cam mechanism|||
