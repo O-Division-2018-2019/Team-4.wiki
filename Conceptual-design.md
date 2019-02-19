@@ -43,5 +43,5 @@
 |Display|LCD display board|Laptop|Mobile|Holographic display|
 |Input|Spark fun|Sensor|Voice command|Mobile|
 |Arm motion|Free sliding|Rack and pinion|Wheels|Belt drive|
-|Arm morphology|One fingered arm|Mounted arm|Arm fixed at the front| |
+|Arm morphology|One fingered arm|Mounted arm|Arm fixed at the front|Humanoid arm |
 |Tapping keys|Servo motor|Cam mechanism|||
