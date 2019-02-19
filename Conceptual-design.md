@@ -31,6 +31,7 @@
 |---|---|-----|
 |Playing of keys according to selected music|Blinking of colorful lights|Realignment of stroke|
 
+![screenshot 4](https://user-images.githubusercontent.com/47130806/52992024-1a42b080-3435-11e9-984e-27c50a491bc3.png)
 
 
 
