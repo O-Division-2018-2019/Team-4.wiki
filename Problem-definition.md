@@ -10,7 +10,7 @@
 |What should be the size of the robot?|Robot should be compact and align with instrument
 |What should be the approximate weight of the model?|Minimum
 What is the budget of the project?|Rs 4000|Constraints|
-|What should be the size of piano to be used?|Approximately 40 cm
+|What should be the size of piano to be used?|40 cm
 |What is the duration for the project completion?|12 weeks
 |What is the duration of one_time operation of machine?|15-20 minutes
 |How many musics should the robot play?|At least 3|
@@ -64,7 +64,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 
 # PROBLEM DEFINITION VERSION 1.2:
-### "To design compact, automated machine of size 40 cm with 25 keys within given budget and time to play piano in the outdoors for entertainment. Each music should not exceed 2 minutes and at least three options should be given to the user to select the desired music."
+### "To design compact, automated machine of size 40 cm with 32 keys within given budget and time to play piano in the outdoors for entertainment. Each music should not exceed 2 minutes and at least three options should be given to the user to select the desired music."
 ### FUNCTIONS
 1. Colorful lights should blink when the machine is playing instrument.
 1. Movement of arms should be bi-directional.
@@ -74,6 +74,6 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 
 # PROBLEM DEFINITION VERSION 1.3:
-### "To design compact, automated bi-directional armed machine to play piano of 40 cm size of 25 keys in the outdoors for  Entertainment. Controlling range of machine should be 5 m and ON/OFF state of machine and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colorful lights within given budget and time,Which can be operated by all the age group."
+### "To design compact, automated bi-directional armed machine to play piano of 40 cm size of 32 keys in the outdoors for  Entertainment. Controlling range of machine should be 5 m and ON/OFF state of machine and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colorful lights within given budget and time,Which can be operated by all the age group."
 
 
