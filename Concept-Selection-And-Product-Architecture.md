@@ -1,4 +1,15 @@
-# Pugh Chart
+# Assigning weightage
+
+|Objectives|Weightage|
+|----------|---------|
+|Automated|9|
+|Feasibility|8|
+|Ease of use|7|
+|Compact|6|
+|Cost|5|
+
+
+#  Pugh Chart
 
 |Objectives|Weightage|Conceptual Design 1|Conceptual Design 2|Conceptual Design 3|Conceptual Design 4|
 |----------|---------|-------------------|-------------------|-------------------|-------------------|
