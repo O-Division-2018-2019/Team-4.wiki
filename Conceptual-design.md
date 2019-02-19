@@ -29,8 +29,7 @@
 
 |One|Two|Three|
 |---|---|-----|
-|Playing of keys according to selected music|Blinking of colorful lights|Realignment of stroke|
-
+|Playing of keys according to selected music|Blinking of colorful lights|
 ![screenshot 1](https://user-images.githubusercontent.com/47130806/52896727-8339e680-31f1-11e9-815a-53e4b813da79.png)
 
 
@@ -39,9 +38,9 @@
 |function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Indication|LED|Buzzer|Voice message|Display message|
-|Controlling machine|Mobile app|IR module|Bluetooth module|Remote |
+|Selection of music|Spark fun|Mobile app|Remote|
 |Display|LCD display board|Laptop|Mobile|Holographic display|
-|Input|Spark fun|Key pad|Voice command|Mobile|
-|Mechanism|Free sliding|Rack and pinion|Wheels|Belt drive|
+|Switching on device|Spark fun|Key pad|Voice command|Bluetooth module|
+|Alignment|Free sliding|Rack and pinion|Wheels||
 |Description of stroke|One fingered arm|Mounted arm|Arm fixed at the front|Humanoid arm |
-|playing keys|Servo motor|Cam mechanism|||
+|playing keys|Servo motor|Cam mechanism||
