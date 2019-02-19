@@ -36,13 +36,15 @@
 1. Robot should be compact and align with the instrument.
 1. weight of the Robot should be minimum.
 1. It should be used by all the age group.
+1. Its cost should be minimum.
+1. It should be feasible.
 
 |OBJECTIVES|AUTOMATED|ATTACHED|COMPACT|PURPOSE|SCORE|
 |----------|---------|--------|-------|---------------|-----|
 |**AUTOMATED**|****|1|1|1|3|
 |**ATTACHED**|0|****|0|0|0|
 |**COMPACT**|0|1|****|0|1|
-|**PURPOSE**|0|1|1|****|2|
+|**FEASIBLE**|0|1|1|****|2|
 
 ## RANK
 1. Automated
@@ -53,7 +55,6 @@
 # PROBLEM DEFINITION VERSION 1.1:
 ### "To design compact, automated machine to play piano for entertainment which can be operated by all the age group."  
 ### CONSTRAINTS
-1. The budget should not exceed Rs.4000.
 1. Project should be completed within 12 weeks.
 1. One time operation of robot should be  15 minutes.
 1. Size of the piano should be 40 cm.
