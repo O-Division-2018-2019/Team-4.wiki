@@ -10,7 +10,6 @@
 |Whether the robot should be fixed with the instrument or removable?|Fixed|
 |What should be the size of the robot?|Robot should be compact and align with instrument|
 |What should be the approximate weight of the model?|Minimum|
-
 |What should be the size of piano to be used?|40 cm|Constraints|
 |What is the duration for the project completion?|12 weeks
 |What is the duration of one_time operation of machine?|15-20 minutes
