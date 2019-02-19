@@ -29,7 +29,7 @@
 
 |One|Two|Three|
 |---|---|-----|
-|Alignment of stroke|Playing of keys according to selected music|Blinking of colorful lights|
+|Blinking of colorful lights|Playing of keys according to selected music|Realignment of stroke|
 
 ![screenshot 1](https://user-images.githubusercontent.com/47130806/52896727-8339e680-31f1-11e9-815a-53e4b813da79.png)
 
