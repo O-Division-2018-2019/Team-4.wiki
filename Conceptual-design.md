@@ -8,7 +8,8 @@
 |2.Selection of music|2.Sound|
 
 
-![screenshot 10](https://user-images.githubusercontent.com/47130834/52901034-cdd45680-3223-11e9-97f2-cac7251e82b7.png)
+![screenshot 6](https://user-images.githubusercontent.com/47130806/52994737-9097e080-343e-11e9-8125-51e93eb95e3d.png)
+
 
 
 ## Task 2.3:Glass box representation of the above system
