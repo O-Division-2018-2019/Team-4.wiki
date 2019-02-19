@@ -5,12 +5,13 @@
 |QUESTIONS SUCH AS|ANSWER|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|------|-----------------------------------|
 |What is the instrument to be played by the machine?|Piano|Objectives|
+|What is the budget of the project?|Rs 4000|
 |For which need do you want the product to be designed?|Entertainment purpose|
-|Whether the robot should be fixed with the instrument or removable?|Fixed
-|What should be the size of the robot?|Robot should be compact and align with instrument
-|What should be the approximate weight of the model?|Minimum
-What is the budget of the project?|Rs 4000|Constraints|
-|What should be the size of piano to be used?|40 cm
+|Whether the robot should be fixed with the instrument or removable?|Fixed|
+|What should be the size of the robot?|Robot should be compact and align with instrument|
+|What should be the approximate weight of the model?|Minimum|
+
+|What should be the size of piano to be used?|40 cm|Constraints|
 |What is the duration for the project completion?|12 weeks
 |What is the duration of one_time operation of machine?|15-20 minutes
 |How many musics should the robot play?|At least 3|
@@ -26,7 +27,7 @@ What is the budget of the project?|Rs 4000|Constraints|
 
 ## REQUIREMENTS
 1. machine should be designed to play piano.
-1. Colourful light should blink when the robot is playing the music.
+1. Colorful light should blink when the robot is playing the music.
 1. keyboard keys should be tapped automatically using aligned arm. 
 1. Next music should be played manually. 
 
