@@ -44,5 +44,5 @@
 |Display|LCD display board|Laptop|Mobile|Holographic display|
 |Switching on device|Spark fun|Key pad|Voice command|Bluetooth module|
 |Alignment|Free sliding|Rack and pinion|Wheels||
-|Description of stroke|One fingered arm|Mounted arm|Arm fixed at the front|Humanoid arm |
+|Description of stroke|One fingered stroke|Mounted|stroke fixed at the front|Humanoid arm |
 |playing keys|Servo motor|Cam mechanism||
