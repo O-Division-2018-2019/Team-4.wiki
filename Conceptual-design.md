@@ -50,3 +50,9 @@
 
 ![img_20190219_082631092](https://user-images.githubusercontent.com/47130806/53144248-83572f00-35c1-11e9-9fb8-c90f7da5344a.jpg)
 
+# DESIGN 1
+
+
+![img_20190219_082554418_hdr](https://user-images.githubusercontent.com/47130806/53144336-ddf08b00-35c1-11e9-8b99-2176ce103fcc.jpg)
+
+# DESIGN 2
