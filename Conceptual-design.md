@@ -74,6 +74,7 @@ Wheel mechanism
 
 # DESIGN 4
 
-![img_20190219_082824846](https://user-images.githubusercontent.com/47130806/53144540-a7674000-35c2-11e9-8d25-ee9282711f63.jpg)
+![img_20190219_082824846](https://user-images.githubusercontent.com/47130806/53144757-8a7f3c80-35c3-11e9-827e-369dca8a9428.jpg)
+
 
 Humanoid arm
