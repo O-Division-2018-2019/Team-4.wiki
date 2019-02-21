@@ -53,6 +53,10 @@
 # DESIGN 1
 
 
-![img_20190219_082554418_hdr](https://user-images.githubusercontent.com/47130806/53144336-ddf08b00-35c1-11e9-8b99-2176ce103fcc.jpg)
+
 
 # DESIGN 2
+
+![img_20190219_082648293](https://user-images.githubusercontent.com/47130806/53144408-24de8080-35c2-11e9-88e8-50a0143e6712.jpg)
+
+# DESIGN 3
