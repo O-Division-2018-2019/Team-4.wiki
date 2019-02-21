@@ -48,4 +48,5 @@
 |Description of stroke|One fingered stroke|Mounted|stroke fixed at the front|Humanoid arm |
 |playing keys|Servo motor|Cam mechanism||
 
+![img_20190219_082631092](https://user-images.githubusercontent.com/47130806/53144248-83572f00-35c1-11e9-9fb8-c90f7da5344a.jpg)
 
