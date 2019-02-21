@@ -69,7 +69,7 @@ Rack and pinion mechanism
 
 # DESIGN 3
 
-![img_20190219_082648293](https://user-images.githubusercontent.com/47130806/53144408-24de8080-35c2-11e9-88e8-50a0143e6712.jpg)
+![screenshot 8](https://user-images.githubusercontent.com/47130806/53145016-9ae3e700-35c4-11e9-8201-bd7f7d14f413.png)
 
 Wheel mechanism
 
