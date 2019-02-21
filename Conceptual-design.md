@@ -61,7 +61,7 @@ Free handle mechanism
 
 # DESIGN 2
 
-![img_20190219_082554418_hdr](https://user-images.githubusercontent.com/47130806/53144464-58210f80-35c2-11e9-968e-662b778713a3.jpg)
+
 
 Rack and pinion mechanism
 
