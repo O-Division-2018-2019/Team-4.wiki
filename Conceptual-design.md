@@ -48,18 +48,32 @@
 |Description of stroke|One fingered stroke|Mounted|stroke fixed at the front|Humanoid arm |
 |playing keys|Servo motor|Cam mechanism||
 
-![img_20190219_082631092](https://user-images.githubusercontent.com/47130806/53144248-83572f00-35c1-11e9-9fb8-c90f7da5344a.jpg)
+
+
+# CONCEPTUAL DESIGNS
 
 # DESIGN 1
 
+![img_20190219_082631092](https://user-images.githubusercontent.com/47130806/53144248-83572f00-35c1-11e9-9fb8-c90f7da5344a.jpg)
 
-![img_20190219_082554418_hdr](https://user-images.githubusercontent.com/47130806/53144464-58210f80-35c2-11e9-968e-662b778713a3.jpg)
-
+Free handle mechanism 
 
 
 # DESIGN 2
 
-![img_20190219_082648293](https://user-images.githubusercontent.com/47130806/53144408-24de8080-35c2-11e9-88e8-50a0143e6712.jpg)
+![img_20190219_082554418_hdr](https://user-images.githubusercontent.com/47130806/53144464-58210f80-35c2-11e9-968e-662b778713a3.jpg)
+
+Rack and pinion mechanism
+
 
 # DESIGN 3
 
+![img_20190219_082648293](https://user-images.githubusercontent.com/47130806/53144408-24de8080-35c2-11e9-88e8-50a0143e6712.jpg)
+
+Wheel mechanism
+
+# DESIGN 4
+
+![img_20190219_082824846](https://user-images.githubusercontent.com/47130806/53144540-a7674000-35c2-11e9-8d25-ee9282711f63.jpg)
+
+Humanoid arm
