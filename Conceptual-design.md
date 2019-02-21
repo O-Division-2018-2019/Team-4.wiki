@@ -47,3 +47,5 @@
 |Alignment|Free sliding|Rack and pinion|Wheels||
 |Description of stroke|One fingered stroke|Mounted|stroke fixed at the front|Humanoid arm |
 |playing keys|Servo motor|Cam mechanism||
+
+
