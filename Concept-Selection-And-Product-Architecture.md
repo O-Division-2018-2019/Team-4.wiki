@@ -32,3 +32,6 @@
 
 
 The Concept selected is 1.
+
+
+![screenshot 17](https://user-images.githubusercontent.com/47130806/53474427-0f21fd00-3a93-11e9-948d-470187698fe2.png)
