@@ -8,7 +8,8 @@
 |2.Selection of music (user interaction)|2.Music according to user’s choice |
 
 
-![screenshot 13](https://user-images.githubusercontent.com/47130806/53472949-1cd58380-3a8f-11e9-88af-549ce2ade8a0.png)
+![screenshot 15](https://user-images.githubusercontent.com/47130806/53473302-11368c80-3a90-11e9-8dfb-f23414d73acf.png)
+
 
 
 
