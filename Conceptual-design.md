@@ -4,11 +4,12 @@
 ## Task 2.2:List the inputs, outputs of the system and represent the black box model
 |Inputs|Outputs|
 |------|-------|
-|1.Power supply|1.Light energy|
-|2.Selection of music|2.Sound|
+|1.Electrical energy (Power supply)|1.Mechanical energy, sound energy|
+|2.Selection of music (user interaction)|2.Music according to user’s choice |
 
 
-![screenshot 6](https://user-images.githubusercontent.com/47130806/52994737-9097e080-343e-11e9-8125-51e93eb95e3d.png)
+![screenshot 13](https://user-images.githubusercontent.com/47130806/53472949-1cd58380-3a8f-11e9-88af-549ce2ade8a0.png)
+
 
 
 
