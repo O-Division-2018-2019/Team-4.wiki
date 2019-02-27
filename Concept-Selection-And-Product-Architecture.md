@@ -57,6 +57,10 @@ The Concept selected is 1.
 
 ![screenshot 17](https://user-images.githubusercontent.com/47130806/53474427-0f21fd00-3a93-11e9-948d-470187698fe2.png)
 
+
+![screenshot 9](https://user-images.githubusercontent.com/47131180/53478472-e69f0080-3a9c-11e9-8d83-1b62a918e1b0.png)
+
+
 ## Identified sub systems are:
 |sl no.|sub systems name|
 |---------|----------------|
