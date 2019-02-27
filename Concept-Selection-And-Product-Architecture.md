@@ -33,6 +33,27 @@
 
 The Concept selected is 1.
 
+## Justification:
+### Design 2
+1. The motor can't move with 5 servos (weight).
+1. Movement of box is not automated.
+1. Since Datum uses sliding mechanism, Rack and pinion mechanism occupies less space.
+1. Using rack and pinion increases cost of system.
+
+###  Design 3
+1. Both are equally automated.
+1. Both are equally Feasible.
+1. As the playing machine is not fixed it will effect the alignment of strokes whereas in design 1 the strokes are well adjusted.
+1. The usage of rails in Design 1 occupy more space whereas in design 3 playing system is compact.
+1. The construction of playing machine in design 3 is comparatively expensive.
+
+### Design 4
+1. In Comparison with datum better automated process can be done in design 1
+1. Designing of this model is not easier in comparison with datum in view of feasibility.
+1. It is difficult for the user to operate it.
+1. Cost of designing this model is expensive compared to datum.
+
+# Glass box representation of product architecture: Clustering of sub system
 
 ![screenshot 17](https://user-images.githubusercontent.com/47130806/53474427-0f21fd00-3a93-11e9-948d-470187698fe2.png)
 
