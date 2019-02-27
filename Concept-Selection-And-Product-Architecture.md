@@ -31,7 +31,7 @@
 |Total||0|-8|-6|-8|
 
 
-The Concept selected is 1.
+The Concept selected is 1(Datum).
 
 ## Justification:
 ### Design 2
