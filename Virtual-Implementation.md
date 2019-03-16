@@ -6,7 +6,8 @@
 |2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930|
 |3.|Stepper Motor|-|60rpm|1|-|150|
 |4.|Motor Driver|-|ULN2003|1|-|100|
-|5.|LCD display|-|8cmX2cm|1|-|200|    
+|5.|LCD display|-|8cmX2cm|1|-|200|  
+  
 
 # Bill of material of Subsystem 1 - Tapping
 
@@ -18,6 +19,8 @@
 |4.|Bread board|-|17cmX6.3cmX0.8cm 440 pts|1|-|90|
 |5.|Bluetooth Module|-|-|1|-|240|
 |6.|LEDs|-|5mm|9|-|18|
+|7.|Resistors|-|-|9|-|-|
+
 
 # Bill of material
 
@@ -33,6 +36,9 @@
 |8.|Bluetooth Module|-|-|1|-|240|
 |9.|Piano|-|35cmX17cm|1|-|	
 |10.|LEDs|-|5mm|9|-|18|
-
+|11.|Resistors|-|-|9|-|-|
+|12.|Single Strand Wire|-||1m|-|35|
+|13.|Nuts Bolts|Metal|-|30|-|50|
+|14.|Jumper Wires|-|-|50||150|
 
       
