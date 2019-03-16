@@ -34,9 +34,9 @@
 |6.|Bread Board|-|17cmX6.3cmX0.8cm 440 pts|1|-|90|
 |7.|LCD Display|-|8cmX2cm|1|-|200|
 |8.|Bluetooth Module|-|-|1|-|240|
-|9.|Piano|-|35cmX17cm|1|-|	
+|9.|Piano|-|35cmX17cm|1|1000|	
 |10.|LEDs|-|5mm|9|-|18|
-|11.|Resistors|-|-|9|-|-|
+|11.|Resistors|-|-|9|-|35|
 |12.|Single Strand Wire|-||1m|-|35|
 |13.|Nuts Bolts|Metal|-|30|-|50|
 |14.|Jumper Wires|-|-|50||150|
