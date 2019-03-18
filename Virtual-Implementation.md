@@ -53,4 +53,9 @@
 |13.|Nuts Bolts|Metal|-|30|-|50|
 |14.|Jumper Wires|-|-|50||150|
 
+# Flow Chart
+
+![total](https://user-images.githubusercontent.com/47131180/54542071-1ae14f00-49c1-11e9-8494-465873fc6f06.jpg)
+
+
       
