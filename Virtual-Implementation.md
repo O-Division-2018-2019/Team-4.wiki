@@ -21,6 +21,11 @@
 |6.|LEDs|-|5mm|9|-|18|
 |7.|Resistors|-|-|9|-|-|
 
+# Flow Chart for Subsystem 2 (Tapping)
+
+![Tapping](https://user-images.githubusercontent.com/47131180/54541775-9262ae80-49c0-11e9-963f-37a6a36a2af8.jpg)
+
+
 
 # Bill of material
 
