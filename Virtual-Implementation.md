@@ -7,6 +7,13 @@
 |3.|Stepper Motor|-|60rpm|1|-|150|
 |4.|Motor Driver|-|ULN2003|1|-|100|
 |5.|LCD display|-|8cmX2cm|1|-|200|  
+
+# Flow Chart For Subsystem 1 (Sliding)
+
+
+![sliding](https://user-images.githubusercontent.com/47131180/54541919-d81f7700-49c0-11e9-9911-e4ee2c404455.jpg)
+
+
   
 
 # Bill of material of Subsystem 1 - Tapping
