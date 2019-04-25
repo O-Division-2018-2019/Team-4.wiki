@@ -6,6 +6,8 @@
 
 
 ## 2.SPRINT 2
+![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
+
 
 
 # Bill of material of Subsystem 1 - Sliding
