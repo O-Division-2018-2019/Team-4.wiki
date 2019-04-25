@@ -20,6 +20,11 @@
 |4.|Motor Driver|-|ULN2003|1|-|100|
 |5.|LCD display|-|8cmX2cm|1|-|200|  
 
+# CIRCUIT DIAGRAM
+
+
+
+
 # Flow Chart For Subsystem 1 (Sliding)
 
 
