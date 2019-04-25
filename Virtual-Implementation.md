@@ -4,7 +4,7 @@
 |------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|                  
 |1.|Acrylic links|Acrylic Sheet|30cmX2cm, 22cmX2cm|2|Laser Cutting|-|
 |2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930|
-|3.|Stepper Motor|-|60rpm|1|-|150|
+|3.|Servo Motor|-|metal gear|1|-|450|
 |4.|Motor Driver|-|ULN2003|1|-|100|
 |5.|LCD display|-|8cmX2cm|1|-|200|  
 
@@ -22,7 +22,7 @@
 |------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|                  
 |1.|Acrylic links|Acrylic Sheet|10cmX1cm, 6cmX1cm|2|Laser Cutting|-|
 |2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930| 
-|3.|Micro Servo Motor|-|5gm-cm, 360 degrees|1|-|170|
+|3.|Servo Motor|-|metal gear, 180 degrees|1|-|450|
 |4.|Bread board|-|17cmX6.3cmX0.8cm 440 pts|1|-|90|
 |5.|Bluetooth Module|-|-|1|-|240|
 |6.|LEDs|-|5mm|9|-|18|
@@ -40,9 +40,9 @@
 |------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|   
 |1.|Acrylic Links|Acrylic Sheet|30X2, 22X2, 10X1, 6X1|4|Laser Cutting|-|
 |2.|Micro controller with Cable|Arduino Mega|AT2560|1|-|900|
-|3.|Stepper Motor|-|60 rpm|1|-|150|
+|3.|Servo Motor|-|meta gear|1|-|450|
 |4.|Motor Driver|-|ULN2003|1|-|100|
-|5.|Micro Servo Motor|-|5gm-cm, 360 degrees|1|-|170|
+|5.|Servo Motor|-|180 degrees|1|-|450|
 |6.|Bread Board|-|17cmX6.3cmX0.8cm 440 pts|1|-|90|
 |7.|LCD Display|-|8cmX2cm|1|-|200|
 |8.|Bluetooth Module|-|-|1|-|240|
