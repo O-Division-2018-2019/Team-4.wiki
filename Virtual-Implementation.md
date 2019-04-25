@@ -1,4 +1,11 @@
 
+# 3D MODEL
+
+## 1.SPRINT 1
+![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
+
+
+## 2.SPRINT 2
 
 
 # Bill of material of Subsystem 1 - Sliding
