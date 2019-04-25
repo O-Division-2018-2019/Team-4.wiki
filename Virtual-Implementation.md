@@ -1,3 +1,6 @@
+
+
+
 # Bill of material of Subsystem 1 - Sliding
 
 |Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
