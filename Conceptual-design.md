@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION:
 ## Task 2.1:For the chosen need statement the problem definition is:
-"To design compact, automated bi-directional armed machine to play piano of size 40 cm and of 32 keys in the outdoors for  Entertainment. Controlling range of machine should be 5 m and ON/OFF state of machine and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough using colorful lights within given budget and time,Which can be operated by all the age group."
+"To design compact, automated bi-directional armed machine to play piano of size 40 cm and of 32 keys in the outdoors for  Entertainment. Controlling range of machine should be 5 m and ON/OFF state of machine and switching of next music should be indicated by light.Each music should not exceed 2 minutes and user should be given at least three options to select their desired music. It should be made attractive enough within given budget and time,Which can be operated by all the age group."
 ## Task 2.2:List the inputs, outputs of the system and represent the black box model
 |Inputs|Outputs|
 |------|-------|
