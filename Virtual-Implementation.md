@@ -26,6 +26,8 @@
 ![WhatsApp Image 2019-04-08 at 8 53 43 PM](https://user-images.githubusercontent.com/47130869/56709328-48e34d00-673e-11e9-8e9b-8d29851f02e4.jpeg)
 
 ## SPRINT 2
+![WhatsApp Image 2019-04-08 at 8 53 43 PM](https://user-images.githubusercontent.com/47130869/56709328-48e34d00-673e-11e9-8e9b-8d29851f02e4.jpeg)
+
 
 
 ## FINAL
