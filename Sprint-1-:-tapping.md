@@ -13,9 +13,7 @@ The excess part of the bolt is cut and filed. The nylon rod is bent according to
 
 
 Servo myservo1;
-
-
-int pos = 0;  
+ 
   
 
 void setup()
