@@ -1,7 +1,10 @@
+## SUBSYSTEM 1
 
-# 3D MODEL
+# 3D model of subsystem 1 -Sliding
 
-## SPRINT 1
+
+
+
 ![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
 
 
@@ -16,13 +19,13 @@
 |5.|LCD display|-|8cmX2cm|1|-|200|  
 
 
-# CIRCUIT DIAGRAM
+# Circuit diagram of Subsystem 1 - Sliding 
 
 ## SPRINT 1
 ![Screenshot (65)](https://user-images.githubusercontent.com/47130806/57314804-f9265d80-710f-11e9-91fb-e6d9dfc03a10.png)
   
 
-# Flow Chart For Subsystem 1 (Sliding)
+# Flow Chart For Subsystem 1 - Sliding
 
 
 
@@ -31,11 +34,25 @@
 
 
 
-## SPRINT 2
+## Subsystem - 2
+
+# 3D model of subsystem 2 - Tapping
+
+
 ![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
 
 
+# Bill of material of Subsystem 1 - Tapping
 
+|Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
+|------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|                  
+|1.|Acrylic links|Acrylic Sheet|10cmX1cm, 6cmX1cm|2|Laser Cutting|-|
+|2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930| 
+|3.|Servo Motor|-|metal gear, 180 degrees|1|-|450|
+|4.|Bread board|-|17cmX6.3cmX0.8cm 440 pts|1|-|90|
+|5.|Bluetooth Module|-|-|1|-|240|
+|6.|LEDs|-|5mm|9|-|18|
+|7.|Resistors|-|-|9|-|-|
 
 
 
@@ -54,17 +71,7 @@
 
   
 
-# Bill of material of Subsystem 1 - Tapping
 
-|Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
-|------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|                  
-|1.|Acrylic links|Acrylic Sheet|10cmX1cm, 6cmX1cm|2|Laser Cutting|-|
-|2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930| 
-|3.|Servo Motor|-|metal gear, 180 degrees|1|-|450|
-|4.|Bread board|-|17cmX6.3cmX0.8cm 440 pts|1|-|90|
-|5.|Bluetooth Module|-|-|1|-|240|
-|6.|LEDs|-|5mm|9|-|18|
-|7.|Resistors|-|-|9|-|-|
 
 # Flow Chart for Subsystem 2 (Tapping)
 
