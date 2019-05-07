@@ -5,11 +5,6 @@
 ![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
 
 
-## SPRINT 2
-![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
-
-
-
 # Bill of material of Subsystem 1 - Sliding
 
 |Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
@@ -20,10 +15,30 @@
 |4.|Motor Driver|-|ULN2003|1|-|100|
 |5.|LCD display|-|8cmX2cm|1|-|200|  
 
+
 # CIRCUIT DIAGRAM
 
 ## SPRINT 1
 ![Screenshot (65)](https://user-images.githubusercontent.com/47130806/57314804-f9265d80-710f-11e9-91fb-e6d9dfc03a10.png)
+  
+
+# Flow Chart For Subsystem 1 (Sliding)
+
+
+
+![sliding](https://user-images.githubusercontent.com/47131180/57286386-c5791280-70d2-11e9-9743-e5b70e5160b9.jpg)
+
+
+
+
+## SPRINT 2
+![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
+
+
+
+
+
+
 
 
 ## SPRINT 2
@@ -34,13 +49,6 @@
 ## FINAL
 ![Screenshot (63)](https://user-images.githubusercontent.com/47130806/57314450-4524d280-710f-11e9-99ce-2187bfb076a3.png)
 
-
-
-# Flow Chart For Subsystem 1 (Sliding)
-
-
-
-![sliding](https://user-images.githubusercontent.com/47131180/57286386-c5791280-70d2-11e9-9743-e5b70e5160b9.jpg)
 
 
 
