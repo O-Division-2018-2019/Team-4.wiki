@@ -1,42 +1,8 @@
-## SUBSYSTEM 1
-
-# 3D model of subsystem 1 -Sliding
 
 
+## Subsystem - 1 (TAPPING)
 
-
-![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
-
-
-# Bill of material of Subsystem 1 - Sliding
-
-|Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
-|------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|                  
-|1.|Acrylic links|Acrylic Sheet|30cmX2cm, 22cmX2cm|2|Laser Cutting|-|
-|2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930|
-|3.|Servo Motor|-|metal gear|1|-|450|
-|4.|Motor Driver|-|ULN2003|1|-|100|
-|5.|LCD display|-|8cmX2cm|1|-|200|  
-
-
-# Circuit diagram of Subsystem 1 - Sliding 
-
-
-![Screenshot (65)](https://user-images.githubusercontent.com/47130806/57314804-f9265d80-710f-11e9-91fb-e6d9dfc03a10.png)
-  
-
-# Flow Chart For Subsystem 1 - Sliding
-
-
-
-![sliding](https://user-images.githubusercontent.com/47131180/57286386-c5791280-70d2-11e9-9743-e5b70e5160b9.jpg)
-
-
-
-
-## Subsystem - 2
-
-# 3D model of subsystem 2 - Tapping
+# 3D model of subsystem 1 - Tapping
 
 
 ![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
@@ -56,19 +22,53 @@
 
 
 
-# Circuit diagram of Subsystem 2 - Tapping 
+# Circuit diagram of Subsystem 1 - Tapping 
 
 
 ![Screenshot (64)](https://user-images.githubusercontent.com/47130806/57314623-a51b7900-710f-11e9-9e82-4bca2a5b53a2.png)
 
 
-# Flow Chart for Subsystem - 2 Tapping
+# Flow Chart for Subsystem - 1 Tapping
 
 ![Tapping](https://user-images.githubusercontent.com/47131180/54541775-9262ae80-49c0-11e9-963f-37a6a36a2af8.jpg)
 
 
 
 
+
+
+## SUBSYSTEM 2 (SLIDING)
+
+# 3D model of subsystem 2 -Sliding
+
+
+
+
+![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
+
+
+# Bill of material of Subsystem 2 - Sliding
+
+|Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
+|------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|                  
+|1.|Acrylic links|Acrylic Sheet|30cmX2cm, 22cmX2cm|2|Laser Cutting|-|
+|2.|Micro Controller with Cable|Arduino Mega|AT2560|1|-|930|
+|3.|Servo Motor|-|metal gear|1|-|450|
+|4.|Motor Driver|-|ULN2003|1|-|100|
+|5.|LCD display|-|8cmX2cm|1|-|200|  
+
+
+# Circuit diagram of Subsystem 2 - Sliding 
+
+
+![Screenshot (65)](https://user-images.githubusercontent.com/47130806/57314804-f9265d80-710f-11e9-91fb-e6d9dfc03a10.png)
+  
+
+# Flow Chart For Subsystem 2 - Sliding
+
+
+
+![sliding](https://user-images.githubusercontent.com/47131180/57286386-c5791280-70d2-11e9-9743-e5b70e5160b9.jpg)
 
 
 
@@ -79,7 +79,7 @@
 
 
 
-# Bill of material
+# Bill of material 
 
 |Sl. no|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication if needed|Cost (in rupees)|
 |------|---------|--------------------------------------|----------------------|-----------------|---------------------|---------------|   
