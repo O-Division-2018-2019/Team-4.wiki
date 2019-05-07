@@ -55,7 +55,7 @@ The Concept selected is 1(Datum).
 
 # Glass box representation of product architecture: Clustering of sub system
 
-![screenshot 17](https://user-images.githubusercontent.com/47130806/53474427-0f21fd00-3a93-11e9-948d-470187698fe2.png)
+![Screenshot (17)](https://user-images.githubusercontent.com/47130806/57330474-c68e5c00-7133-11e9-914f-f5877c5c2673.png)
 
 
 # Component Hierarchy
