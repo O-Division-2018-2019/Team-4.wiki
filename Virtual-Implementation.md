@@ -30,7 +30,8 @@
 
 # Flow Chart for Subsystem - 1 Tapping
 
-![Tapping](https://user-images.githubusercontent.com/47131180/54541775-9262ae80-49c0-11e9-963f-37a6a36a2af8.jpg)
+![Tapping](https://user-images.githubusercontent.com/47131180/57323543-9939b200-7123-11e9-9972-aa31b3226f2c.jpg)
+
 
 
 
