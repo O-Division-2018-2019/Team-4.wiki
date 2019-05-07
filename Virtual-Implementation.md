@@ -21,7 +21,7 @@
 
 # Circuit diagram of Subsystem 1 - Sliding 
 
-## SPRINT 1
+
 ![Screenshot (65)](https://user-images.githubusercontent.com/47130806/57314804-f9265d80-710f-11e9-91fb-e6d9dfc03a10.png)
   
 
@@ -56,15 +56,19 @@
 
 
 
+# Circuit diagram of Subsystem 2 - Tapping 
 
 
-## SPRINT 2
 ![Screenshot (64)](https://user-images.githubusercontent.com/47130806/57314623-a51b7900-710f-11e9-9e82-4bca2a5b53a2.png)
 
 
+# Flow Chart for Subsystem - 2 Tapping
 
-## FINAL
-![Screenshot (63)](https://user-images.githubusercontent.com/47130806/57314450-4524d280-710f-11e9-99ce-2187bfb076a3.png)
+![Tapping](https://user-images.githubusercontent.com/47131180/54541775-9262ae80-49c0-11e9-963f-37a6a36a2af8.jpg)
+
+
+
+
 
 
 
@@ -72,10 +76,6 @@
   
 
 
-
-# Flow Chart for Subsystem 2 (Tapping)
-
-![Tapping](https://user-images.githubusercontent.com/47131180/54541775-9262ae80-49c0-11e9-963f-37a6a36a2af8.jpg)
 
 
 
@@ -97,6 +97,12 @@
 |12.|Single Strand Wire|-||1m|-|35|
 |13.|Nuts Bolts|Metal|-|30|-|50|
 |14.|Jumper Wires|-|-|50||150|
+
+
+# Circuit Diagram
+![Screenshot (63)](https://user-images.githubusercontent.com/47130806/57314450-4524d280-710f-11e9-99ce-2187bfb076a3.png)
+ 
+
 
 # Flow Chart
 
