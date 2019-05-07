@@ -38,7 +38,7 @@
 # Flow Chart For Subsystem 1 (Sliding)
 
 
-![sliding](https://user-images.githubusercontent.com/47131180/54541919-d81f7700-49c0-11e9-9911-e4ee2c404455.jpg)
+
 
 
   
