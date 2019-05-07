@@ -5,7 +5,7 @@
 # 3D model of subsystem 1 - Tapping
 
 
-![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
+![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
 
 
 # Bill of material of Subsystem 1 - Tapping
@@ -42,9 +42,9 @@
 # 3D model of subsystem 2 -Sliding
 
 
+![Screenshot (39)](https://user-images.githubusercontent.com/47130869/56708973-66171c00-673c-11e9-95f2-b48e6d0a1c2a.png)
 
 
-![Screenshot (38)](https://user-images.githubusercontent.com/47130869/56708863-facd4a00-673b-11e9-9d81-7675fdccb0f4.png)
 
 
 # Bill of material of Subsystem 2 - Sliding
