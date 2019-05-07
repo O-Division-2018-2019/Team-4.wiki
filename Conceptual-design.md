@@ -30,11 +30,11 @@
 
 3.Playing instrument
 
-|One|Two|Three|
-|---|---|-----|
-|Playing of keys according to selected music|Blinking of colorful lights|Realignment of stroke|
+|One|Two|
+|---|-----|
+|Playing of keys according to selected music|Realignment of stroke|
 
-![screenshot 4](https://user-images.githubusercontent.com/47130806/52992024-1a42b080-3435-11e9-984e-27c50a491bc3.png)
+![Screenshot (4)](https://user-images.githubusercontent.com/47130806/57329509-89c16580-7131-11e9-8c33-a93de4f83d9d.png)
 
 
 
