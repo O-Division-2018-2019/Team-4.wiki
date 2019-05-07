@@ -1,7 +1,7 @@
 # FLOW CHART OF ENTIRE SYSTEM
 
-![total](https://user-images.githubusercontent.com/47131180/57286536-0cff9e80-70d3-11e9-9c47-5fd3a76bc470.jpg)
 
+![total](https://user-images.githubusercontent.com/47131180/57323683-cc7c4100-7123-11e9-94d0-658d44f784d7.jpg)
 
 # CIRCUIT DIAGRAM
 ![Screenshot (63)](https://user-images.githubusercontent.com/47130806/57315052-6cc86a80-7110-11e9-86b6-618bba9b19ed.png)
