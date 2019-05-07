@@ -56,7 +56,7 @@
 1. Project should be completed within 12 weeks.
 1. One time operation of robot should be  15 minutes.
 1. Size of the piano should be 40 cm.
-1. For lighting, number of LED's should be 10.
+1. For indication, number of LED should be 1.
 1. Robot should be designed to play in the outdoors. 
 1. Each music should be of 2 minutes.
 1. Number of options of music given to the user should be three.
