@@ -58,7 +58,7 @@
 
 ![img_20190219_082631092](https://user-images.githubusercontent.com/47130806/53144248-83572f00-35c1-11e9-9fb8-c90f7da5344a.jpg)
 
-Free handle mechanism 
+Free sliding mechanism 
 
 
 # DESIGN 2
